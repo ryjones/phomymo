@@ -1,8 +1,11 @@
+# SPDX-License-Identifier: MIT
+
 .*
 !.github/
 *.md
 !README.md
 !docs/manual.md
+!docs/manual-macos.md
 node_modules/
 
 # Playwright
@@ -16,3 +19,7 @@ src/web/robots.txt
 src/web/screenshot.png
 src/web/google*.html
 archive/
+
+# macOS app build output
+macos/build/
+xcuserdata/
